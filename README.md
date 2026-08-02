@@ -1,5 +1,5 @@
 
-### Hi there, I'm Sudarshan - 👋 
+### Hi, I'm Sudarshan - 👋 
 
 ## I'm a Founder of vyapardost and Coding Enthusiast!!
 
