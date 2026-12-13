@@ -1,13 +1,9 @@
 
 ### Hi, I'm Sudarshan - 👋 
 
-## I'm a Founder of vyapardost and Coding Enthusiast!!
+## Senior Backend Engineer with founding experience building enterprise B2B SaaS platforms. 
 
-- 🚀 Building Procurement SaaS software
-- ⚡ Top10 Construction Tech Startups, Recognized by Mahindra.
-- 👯 I’m looking to coonect with Developers.
-- 🥅 2024 Goals: Help 100+ Organizations to automate their business
-- 🌱 Exploring things which can create positive impact on human life.
+- ⚡ Ex Founder - Vyapardost - Top10 Construction Tech Startups, Recognized by Mahindra.
 
 
 ### Connect with me ☕:
@@ -54,8 +50,8 @@
 <img  alt="React"  src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 <img  alt="Next.js"  src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 <img alt="Redux"src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
-<img  alt="react router"  src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" />
-<img  alt="react query"  src="https://img.shields.io/badge/React%20Query-FF4154.svg?style=for-the-badge&logo=React-Query&logoColor=white" />
+<img  alt="tanstack router"  src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" />
+<img  alt="tanstack query"  src="https://img.shields.io/badge/React%20Query-FF4154.svg?style=for-the-badge&logo=React-Query&logoColor=white" />
 
 <!-- <img  alt="React Native"  src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> -->
 
